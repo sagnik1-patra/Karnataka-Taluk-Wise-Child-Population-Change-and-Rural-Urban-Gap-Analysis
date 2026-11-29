@@ -1,0 +1,27 @@
+source_file: 2_2.4_b_0.csv
+source_rows: 227
+evaluated_taluks: 227
+target: total_2011
+features:
+- total_2001
+- rural_2001
+- urban_2001
+method: AIS clonal selection for Ridge alpha
+search_objective: Minimize mean inner cross-validation MAE in percentage points
+outer_folds: 5
+inner_folds: 4
+random_seed: 42
+ais_settings:
+  population_size: 14
+  selected_count: 4
+  generations: 8
+  log10_alpha_min: -4.0
+  log10_alpha_max: 4.0
+final_alpha: 1.2511229769215944
+zero_policy: Rural and urban zeros are treated as missing pending source verification.
+zeros_treated_as_missing:
+  rural_2001: 1
+  urban_2001: 8
+  rural_2011: 2
+  urban_2011: 25
+sklearn_version: 1.7.1

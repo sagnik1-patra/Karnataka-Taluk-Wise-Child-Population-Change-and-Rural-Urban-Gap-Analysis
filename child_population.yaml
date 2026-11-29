@@ -1,0 +1,31 @@
+source_file: 2_2.4_b_0.csv
+years:
+- 2001
+- 2011
+row_count: 227
+algorithm: KMeans
+n_clusters: 3
+random_state: 42
+n_init: 20
+feature_order:
+- total_2001
+- total_change_pp
+- rural_2001
+- rural_change_pp
+- urban_2001
+- urban_change_pp
+gap_definition: Rural share minus urban share, in percentage points.
+change_definition: 2011 value minus 2001 value, in percentage points.
+zero_policy: Rural and urban zeros are treated as missing pending source verification.
+  Missing features are median-imputed for clustering only.
+zeros_treated_as_missing:
+  rural_2001: 1
+  urban_2001: 8
+  rural_2011: 2
+  urban_2011: 25
+silhouette_score: 0.4729523924245547
+cluster_counts:
+  '0': 132
+  '1': 94
+  '2': 1
+scikit_learn_version: 1.7.1
