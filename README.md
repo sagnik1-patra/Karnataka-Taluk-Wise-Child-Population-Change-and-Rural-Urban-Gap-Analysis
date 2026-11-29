@@ -1,5 +1,5 @@
 # AI-Based Karnataka Taluk-Wise Child Population Change and Rural–Urban Gap Analysis 
-
+ 
 This project analyzes how the **child population share** changed across Karnataka taluks between 2001 and 2011. It compares rural and urban trends and evaluates how accurately each taluk’s 2011 total share can be estimated from its 2001 census indicators.
 
 The project includes a baseline regression workflow and two tuning workflows that use **Artificial Immune System (AIS) clonal selection** and **Particle Swarm Optimization (PSO)** to select the regularization parameter for Ridge regression.
